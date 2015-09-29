@@ -58,29 +58,7 @@ This is my idea of the basic architecture. The Frame Parser parses a leap
 motion frame into our own model, which contains information about hand 
 positions so that it can be used in our gesture configuration.
 
-This picture is still missing the Feedback Manager for sound, notifications 
-and other stuff that provides the user feedback regarding their hand gestures.
-
-```
-------                ------------               -------------------
-|Leapd| ------------> |Frame Parser|  ------->  | Leapgim model     |
- -----                ------------              | -> Gesture Config |
-                                                | -> Current Frame  |
------------------------------------------------ | -> Previous Frame |
-|         |                           |          -------------------
-|         |                           |
-|         |------------------         |
-|         | Keyboard Manager |        |
-|         -------------------         |
-|            -> RobotJS calls         |----------------
-|                                     | Mouse Manager |
-|                                     -----------------
-|----------------                       -> RobotJS calls
-| Script Manager |
- ----------------      
-    -> System calls
-```
-
+![](https://docs.google.com/drawings/d/1cih8U3E3w2UDSuqMsu56DhNZqpyo82FYeOWyugQiPDQ/pub?w=826&h=875)
 
 Leapgim Frame/Hand model
 ------------------------
