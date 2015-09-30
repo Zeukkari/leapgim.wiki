@@ -2,7 +2,6 @@ Leapgim Development Plan
 ========================
 
 Developers:
-- Andrushin Anton
 - Petre Tudor
 - Timo Aho
 
@@ -60,42 +59,6 @@ positions so that it can be used in our gesture configuration.
 
 ![](https://docs.google.com/drawings/d/1cih8U3E3w2UDSuqMsu56DhNZqpyo82FYeOWyugQiPDQ/pub?w=826&h=875)
 
-Leapgim Frame/Hand model
-------------------------
-
-The leapgim frame model contains human readable information about tracked 
-hands. Properties supported in the legacy version at least included:
-
-- Finger extended state for each finger
-
-- Palm position: {x,y,z} - a 3-element object representing a point in 3d 
-space. The sensor device is used as the point of origin, and the possible 
-values are [0..1] for y and [-1..1] for x and z. Palm position is mainly used 
-for mouse control.
-
-- Palm direction: ["up", "down", "left", "right", "forward", "backward"]
-
-- Grab strength: [0..1]
-
-- Pinch strength: [0..1]
-
-- Pinching finger: ["indexFinger", "middleFinger", "ringFinger", "pinkie"]
-
-- Hand movement direction: {x,y,z} - a 3-element object representing a vector 
-{x,y,z}
-
-
-The legacy version of leapgim old held one model, but we could consider keeping the previous frame saved as well. This would allow as to configure gestures e.g. "hand movement changed from left to right after the previous moment".
-
-
-Leapgim Gesture model
----------------------
-
-Gesture model contained pretty much the same field as frame model, with some notable differences:
-- For numeric values a {min, max} map object was used to provide acceptable parameters for each gesture.
-- Timer attributes for gestures that were to be held a certain time perioid before triggering an action.
-- Any value could basically be ommitted.
-
 
 Mouse control tech notes
 ------------------------
@@ -117,6 +80,57 @@ position reaches the border of sensor read area.
 A notable benefit for using a sensitivity value greater than one is that hand 
 confidence levels drop in the edges. Forcing the user to remain in the middle 
 of the device FOV greatly increases accuracy near screen borders.
+
+
+Leapgim Frame/Hand model
+------------------------
+
+The leapgim frame model contains human readable information about tracked 
+hands. 
+
+Legend:
+
+{x,y,z} - a 3-element object representing a point in 3d 
+space. The sensor device is used as the point of origin, and the possible 
+values are [0..1] for y and [-1..1] for x and z. Palm position is mainly used 
+for mouse control.
+
+{direction} - ["up", "down", "left", "right", "forward", "backward"]
+
+{extendedFingers} - { findexFinger, middleFinger, ringFinger, pinky, thumb }
+
+{pinchingFinger} - [ "findexFinger", "middleFinger", "ringFinger", "pinky" ]
+
+
+Hand model spec:
+
+- handType: [ "left", "right" ]
+- extendedFingers: {extendedFingers}
+- pinchingFinger: {pinchingFinger}
+- position: {x,y,z}
+- palmDirection: {direction}
+- palmNormal: {direction}
+- grabStrength: [0..1]
+- pinchStrength: [0..1]
+
+
+The legacy version of leapgim old held one model, but we could consider keeping the previous frame saved as well. This would allow as to configure gestures e.g. "hand movement changed from left to right after the previous moment".
+
+This draft does not include gestures. Should pass inforrmation about native leap gestures in a seperate array.
+
+This draft does not include timed gestures. We need to include timers at some point.
+
+
+Leapgim Config Gesture model
+----------------------------
+
+Gesture model contained pretty much the same field as frame model, with some notable differences:
+- For numeric values a {min, max} map object was used to provide acceptable parameters for each gesture.
+- Timer attributes for gestures that were to be held a certain time perioid before triggering an action.
+- Any value could basically be ommitted.
+
+
+
 
 
 Github
