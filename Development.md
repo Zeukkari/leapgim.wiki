@@ -137,16 +137,24 @@ Ok so ZeroMQ doesn't *quite* support a browser context. It provides a communicat
 
 One alternative is to use a proxy component to relay the messages between the browser and the server via something like socket.io. We could write our own proxy but finished implementations are already available.
 
-Another alternative is to use JSMQ.
 
-Some leads:
+ZWSSock & JSQM
+--------------
 
-- https://github.com/tailhook/zerogw
-- http://stackoverflow.com/questions/8145060/zeromq-in-javascript-client
-    -> https://bitbucket.org/vladev/sockjsproxy/
 - https://github.com/zeromq/JSMQ
 - https://github.com/ZeroMQ/zwssock
-- http://avalanche123.com/blog/2012/02/25/interacting-with-zeromq-from-the-browser/
+
+NullMQ
+------
+
+http://avalanche123.com/blog/2012/02/25/interacting-with-zeromq-from-the-browser/
+
+
+Discussion on ZMQ page
+----------------------
+
+http://zeromq.org/topics:0mq-over-http
+https://www.addthis.com/blog/2015/03/09/reliable-low-latency-request-reply-with-zeromq/#.Vg7xsJcxep8
 
 
 Desktop application development: NW.js alternatives
@@ -157,8 +165,6 @@ NW.js alternatives:
     -> Ok this one looks really promising based on the apps implemented
 - https://bitbucket.org/chromiumembedded/cef ?
 - http://doc.qt.io/qt-5/qtwebkit-index.html ?
-
-
 
 
 Github
