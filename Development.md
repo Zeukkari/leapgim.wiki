@@ -130,6 +130,34 @@ Gesture model contained pretty much the same field as frame model, with some not
 - Any value could basically be ommitted.
 
 
+ZeroMQ browser integration for Leapgim
+======================================
+
+Ok so ZeroMQ doesn't *quite* support a browser context. It provides a communication channel via tcp, inter-thread, or inter-process transports, while in the browsers we can basically use http and websocket transports.
+
+One alternative is to use a proxy component to relay the messages between the browser and the server via something like socket.io. We could write our own proxy but finished implementations are already available.
+
+Another alternative is to use JSMQ.
+
+Some leads:
+
+- https://github.com/tailhook/zerogw
+- http://stackoverflow.com/questions/8145060/zeromq-in-javascript-client
+    -> https://bitbucket.org/vladev/sockjsproxy/
+- https://github.com/zeromq/JSMQ
+- https://github.com/ZeroMQ/zwssock
+- http://avalanche123.com/blog/2012/02/25/interacting-with-zeromq-from-the-browser/
+
+
+Desktop application development: NW.js alternatives
+===================================================
+
+NW.js alternatives:
+- https://en.wikipedia.org/wiki/Chromium_Embedded_Framework
+    -> Ok this one looks really promising based on the apps implemented
+- https://bitbucket.org/chromiumembedded/cef ?
+- http://doc.qt.io/qt-5/qtwebkit-index.html ?
+
 
 
 
