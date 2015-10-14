@@ -62,6 +62,10 @@ Script Evocation
 - Evoke
 - Start|Stop
 
+Leapgim Control
+---------------
+
+Actions for redirecting leapgim data to certain client, or load a new recipe set in the current receiver. 
 
 Leapgim Client Config
 =====================
