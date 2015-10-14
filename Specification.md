@@ -100,9 +100,10 @@ Recipes
 Flow Chart
 ----------
 
+```
         server                              client
 leap frame - leapgim frame -------> leapgim gesture - action
-
+´´´
 
 Leapgim Server Config
 =====================
