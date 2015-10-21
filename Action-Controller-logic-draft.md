@@ -1,3 +1,4 @@
+```
 Setup:
 - Load config
   - Validate Actions
@@ -37,3 +38,4 @@ Loop through recipes and trigger actions and tear down actions as necessary:
     - If recipe state is active and the triggering sign is not then call tear down and set state to inactive
     - If recipe state is inactive or pending and wanted sign is in validated sign list
       - Trigger action and set state to inactive
+```
