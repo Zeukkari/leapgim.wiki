@@ -46,3 +46,10 @@ Alpha release
 -------------
 
 - The legacy version is hosted in npm and is currently linking to our repository. The version in npm is outdated and doesn't work, while our current version seems robust for basic mouse control. Let's do a release during the weekend cuz we're getting bad PR because of it.
+
+
+Cross platform support
+----------------------
+
+- Test on Windows
+- Test on OS X
