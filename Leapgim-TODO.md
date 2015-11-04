@@ -16,19 +16,19 @@ GUI
 Integration
 -----------
 
-- Use source maps
+- Use source maps ONE
 
-- Server autoreload
+- Server autoreload DONE
 
-- A convenience script for running both the client and the server from a single script
+- A convenience script for running both the client and the server from a single script DONE
 
 
 Extend gesture support
 ----------------------
 
-- timed gestures
+- timed gestures DONE
 
-- tear down gestures (mouse button up when a pinch gesture is no longer present)
+- tear down gestures (mouse button up when a pinch gesture is no longer present) DONE
 
 - swipe and circle
 
