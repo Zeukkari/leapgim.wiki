@@ -1,0 +1,76 @@
+```
+Feedback:
+  type: object
+  columns:
+    visual:
+      type: string
+    audio:
+      type: string
+
+Action:
+  columns:
+    type:
+      type: enum
+      values: ['mouse', 'keyboard', 'profile', 'exec', 'compound']
+    action:
+      type: string
+    actions:
+      type: array
+    target:
+      type: string
+    feedback:
+      type: Feedback
+
+Sign:
+  columns:
+    pinch:
+      type: object
+      columns:
+        pincher:
+          type: enum
+          values: ['indexFinger', 'middleFinger', 'ringFinger', 'pinky', 'thumb']
+        min:
+          type: float
+        max:
+          type: float
+    grab:
+      type: object
+      columns:
+        min:
+          type: float
+        max:
+          type: float
+    extendedFingers:
+      type: object
+      columns:
+        indexFinger:
+          type: boolean
+        middleFinger:
+          type: boolean
+        ringFinger:
+          type: boolean
+        pinky:
+          type: boolean
+        thumb:
+          type: boolean
+    minTime:
+      type: integer
+    feedback:
+      type: Feedback
+
+Recipe:
+  columns:
+    action:
+      type: Action
+    signs:
+      type: array
+    continuous:
+      type: boolean
+    chargeDelay:
+      type: integer
+    tearDown:
+      type: Action
+    tearDownDelay
+      type: integer
+
+```
