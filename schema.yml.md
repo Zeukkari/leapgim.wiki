@@ -3,9 +3,13 @@ Feedback:
   type: object
   columns:
     visual:
-      type: string
+      type: object
+        id:
+          type: string (html element id)
+        msg:
+          type: string
     audio:
-      type: string
+      type: string (path to audio file)
 
 Action:
   columns:
@@ -20,6 +24,11 @@ Action:
       type: string
     feedback:
       type: Feedback
+    button:
+      type: string
+    delay: 
+      type: int (milliseconds)
+    
 
 Sign:
   columns:
