@@ -27,7 +27,7 @@ Action:
     button:
       type: string
     delay: 
-      type: int (milliseconds)
+      type: integer (milliseconds)
     direction:
       type: enum
       values: ['up', 'down', 'left', 'right']
@@ -80,10 +80,10 @@ Recipe:
     continuous:
       type: boolean
     chargeDelay:
-      type: integer
+      type: integer (milliseconds)
     tearDown:
       type: Action
     tearDownDelay
-      type: integer
+      type: integer (milliseconds)
 
 ```
