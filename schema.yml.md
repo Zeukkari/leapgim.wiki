@@ -19,7 +19,7 @@ Action:
     action:
       type: string
     actions:
-      type: array (values are Actions names)
+      type: array (values are Action names)
     target:
       type: string
     feedback:
@@ -76,7 +76,7 @@ Recipe:
     action:
       type: Action
     signs:
-      type: array
+      type: array (values are Sign names)
     continuous:
       type: boolean
     chargeDelay:
