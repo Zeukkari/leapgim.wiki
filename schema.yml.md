@@ -19,7 +19,7 @@ Action:
     action:
       type: string
     actions:
-      type: array
+      type: array (values are Actions names)
     target:
       type: string
     feedback:
@@ -28,7 +28,11 @@ Action:
       type: string
     delay: 
       type: int (milliseconds)
-    
+    direction:
+      type: enum
+      values: ['up', 'down', 'left', 'right']
+    magnitude:
+      type: float
 
 Sign:
   columns:
